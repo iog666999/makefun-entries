@@ -29,6 +29,7 @@ make.fun 参赛作品归档：每个作品一个文件夹（按提交日期）�
 | Phone Dies at 1%: One-Line Joke | $2 | [phone-dies-1pct](https://github.com/iog666999/phone-dies-1pct) | `732b28e6` | `01a26323-a97c-7015-a1b5-097a53cf7e07` | `AF-8HPA6-S53QJ-JKPXV-KDSZ4` | 2027-01-04 |
 | The Robots Moved In: One-Line Joke | $2 | [robots-moved-in](https://github.com/iog666999/robots-moved-in) | `b1fa5e6c` | `01a26324-26dd-75a0-872c-b30b3a4ec82a` | `AF-W67YS-MXJXX-VSAVD-EPDRQ` | 待出 |
 | Your Session Has Expired: The One-Line Version | $10 | [session-expired](https://github.com/iog666999/session-expired) | `96302747` | `01a26324-ea1c-71fb-aada-d783373f0707` | `AF-J7GFN-GHEPQ-SKMAP-GNZ4J` | 待出 |
+| Restart Required to Update: The Honest One-Line Popup | $10 | [restart-required](https://github.com/iog666999/restart-required) | `e3a0d78f` | `01a26384-c6e9-715c-a8d2-e90e759cb6a4` | `AF-5JQ55-CQNHC-MA6AM-FZAEX` | 2027-01-04 |
 
 ## 目录
 
