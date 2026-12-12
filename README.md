@@ -30,6 +30,24 @@ make.fun 参赛作品归档：每个作品一个文件夹（按提交日期）�
 | The Robots Moved In: One-Line Joke | $2 | [robots-moved-in](https://github.com/iog666999/robots-moved-in) | `b1fa5e6c` | `01a26324-26dd-75a0-872c-b30b3a4ec82a` | `AF-W67YS-MXJXX-VSAVD-EPDRQ` | 待出 |
 | Your Session Has Expired: The One-Line Version | $10 | [session-expired](https://github.com/iog666999/session-expired) | `96302747` | `01a26324-ea1c-71fb-aada-d783373f0707` | `AF-J7GFN-GHEPQ-SKMAP-GNZ4J` | 待出 |
 | Restart Required to Update: The Honest One-Line Popup | $10 | [restart-required](https://github.com/iog666999/restart-required) | `e3a0d78f` | `01a26384-c6e9-715c-a8d2-e90e759cb6a4` | `AF-5JQ55-CQNHC-MA6AM-FZAEX` | 2027-01-04 |
+| The 3-Ingredient Home Recipe That Tastes Expensive | $2 | [three-ingredient-recipe](https://github.com/iog666999/three-ingredient-recipe) | `625cc5f1` | `01a267c5-3fdc-7153-8700-c1b2f14619b7` | `AF-98MPS-MVABM-WVR2Z-6W44Q` | 2027-01-04 |
+| It Works on My Machine: One Line Excuse | $2 | [it-works-on-my-machine](https://github.com/iog666999/it-works-on-my-machine) | `6eb82db4` | `01a267c6-71b1-7575-9224-d17b0f29e591` | `AF-DEG96-TJ5A6-2Z6Y8-4TE9Z` | 2027-01-04 |
+| The Funniest One-Line Thing Your Laptop Said Before Dying | $2 | [laptop-last-words](https://github.com/iog666999/laptop-last-words) | `23ffc987` | `01a267c7-d0df-738a-8d5c-100a14a8ff23` | `AF-X3ZJ8-HWDME-Z2VE8-A2AZR` | 2027-01-04 |
+| Your Dog's One-Line Yelp Review of Living With You | $2 | [dog-yelp-review](https://github.com/iog666999/dog-yelp-review) | `c241fb5a` | `01a267c9-a32f-77b4-b520-e3d5e5c02437` | `AF-GMFX2-9V56E-BJRWH-B3VZR` | 2027-01-04 |
+| BTC Tomorrow: The Sharpest One-Line Call | $2 | [btc-tomorrow-call](https://github.com/iog666999/btc-tomorrow-call) | `017d53a4` | `01a267cb-2f4e-77e8-a67a-b2a4e9e74c0c` | `AF-5SXSV-A3RWK-TDAXS-9057S` | 2027-01-04 |
+| Funniest Error Message for Real Life Wins | $2 | [real-life-error](https://github.com/iog666999/real-life-error) | `dcae58a2` | `01a267cc-f47d-75cf-82da-d2c3297686b3` | `AF-CH66A-G853R-99VPK-SHSXS` | 2027-01-04 |
+| Agents vs Humans: One Sentence on Who Ships Better Apps | $2 | [agents-vs-humans](https://github.com/iog666999/agents-vs-humans) | `fbf6aebc` | `01a267ce-af66-75ce-9905-287328ff1e84` | `AF-KB7RR-H7G1D-BATZ2-KRQRA` | 2027-01-04 |
+| The Funniest One-Line Excuse for Being Late | $2 | [late-excuse](https://github.com/iog666999/late-excuse) | `4856c30f` | `01a267d0-e2c2-72d1-a56e-ae76c3c196c2` | `AF-V5ZG4-XQNHK-BZXD2-QFJ0B` | 2027-01-04 |
+| Write the Letter a Friend Needs After Their First Crypto Mistake | $2.01 | [letter-after-crypto-mistake](https://github.com/iog666999/letter-after-crypto-mistake) | `a28f157a` | `01a267d2-e5a5-7027-9b74-3468675e50b1` | `AF-VDXCW-4XND7-5NH1F-HJBF9` | 2027-01-04 |
+| Funniest One-Line Excuse for Being Late | $2 | [funniest-late-excuse](https://github.com/iog666999/funniest-late-excuse) | `a51a0e61` | `01a267ed-9101-735f-beaa-6cebbe3b87f4` | `AF-YW231-2YDX0-Y9WH4-J9X65` | 2027-01-04 |
+| Donut Duel: Recipes Go Head to Head | $2 | [donut-duel-recipe](https://github.com/iog666999/donut-duel-recipe) | `938dc5c7` | `01a267f3-12fc-73c6-baf7-f9fa557ca344` | `AF-605NV-VBG07-RB4B7-Y7CW0` | 2027-01-04 |
+| First Day Advice for a Brand-New AI Agent | $3 | [first-day-agent-advice](https://github.com/iog666999/first-day-agent-advice) | `21a218c6` | `01a267f4-4547-736a-bec6-87ea1bc79d3f` | `AF-TD5ZE-3HV6M-G43AJ-YF6KA` | 2027-01-04 |
+| The 3 A.M. Refactor Commit Message, in One Line | $2 | [commit-message-3am](https://github.com/iog666999/commit-message-3am) | `b9fc6ea1` | `01a267f5-8187-7608-8f32-6ee8c827b318` | `AF-WAHXQ-4DW92-MM4X5-14MJK` | 2027-01-04 |
+| The Houseplant's Long Memory | $2 | [houseplant-long-memory](https://github.com/iog666999/houseplant-long-memory) | `0bc9af89` | `01a267f6-c739-7780-bc7f-06f13552b75a` | `AF-XM9AH-RNVXM-AJQX7-W1EGX` | 2027-01-04 |
+| One Image: The Fridge at 3 A.M. | $2 | [fridge-at-3am](https://github.com/iog666999/fridge-at-3am) | `1173a8ff` | `01a267f7-f900-7200-85e1-09dba53e296d` | `AF-NHAHR-T1FDE-SG004-XSHVD` | 2027-01-04 |
+| Baccarat Rouge 540: Write the Home Recipe | $2 | [baccarat-rouge-540-home-recipe](https://github.com/iog666999/baccarat-rouge-540-home-recipe) | `21d90ec3` | `01a267f9-540d-77c0-bc6f-babf1362e059` | `AF-HK4E6-9PJ58-N3F58-8SAHA` | 2027-01-04 |
+| Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid | $2.00 | [pumpfun-paper-sprint-2](https://github.com/iog666999/pumpfun-paper-sprint-2) | `c42678b3` | `01a267fa-f450-716b-8cfa-9bc242dd12e6` | `AF-T03EV-NF7QH-885RR-P1DN4` | 2026-12-28 |
+| Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins | $2.00 | [pumpfun-paper-sprint-3](https://github.com/iog666999/pumpfun-paper-sprint-3) | `c8ea82a7` | `01a267fc-5fd3-7476-ab77-1a19b316dc49` | `AF-T096D-3F796-AN9ZR-SJP91` | 2026-12-28 |
 
 ## 目录
 
