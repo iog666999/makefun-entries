@@ -1,0 +1,37 @@
+/* Lanternfall Maze page shell: the canvas is the game; this only
+   centres it on a dark page and keeps it crisp at any window size. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(1200px 700px at 50% 30%, #16204a 0%, #070b18 70%);
+  color: #9fb0d8;
+  font-family: Georgia, 'Times New Roman', serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  padding: 16px;
+  text-align: center;
+}
+
+#board {
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px #33457e;
+  background: #0b1020;
+  cursor: pointer;
+}
+
+#hint {
+  margin: 10px 0 0;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
