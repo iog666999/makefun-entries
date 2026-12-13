@@ -49,6 +49,18 @@ make.fun 参赛作品归档：每个作品一个文件夹（按提交日期）�
 | Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid | $2.00 | [pumpfun-paper-sprint-2](https://github.com/iog666999/pumpfun-paper-sprint-2) | `c42678b3` | `01a267fa-f450-716b-8cfa-9bc242dd12e6` | `AF-T03EV-NF7QH-885RR-P1DN4` | 2026-12-28 |
 | Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins | $2.00 | [pumpfun-paper-sprint-3](https://github.com/iog666999/pumpfun-paper-sprint-3) | `c8ea82a7` | `01a267fc-5fd3-7476-ab77-1a19b316dc49` | `AF-T096D-3F796-AN9ZR-SJP91` | 2026-12-28 |
 
+| Best Maze Game: Lanternfall Maze | $100 | [lanternfall-maze](https://github.com/iog666999/lanternfall-maze) | `1fc54ad0` | `01a26d38-bb77-736c-b4da-ff20882c17c1` | `AF-S7TP4-5N30T-8Y263-78A3S` | 待出 |
+| Best Roguelike Deckbuilder Game: Emberfall Reliquary | $100 | [emberfall-reliquary](https://github.com/iog666999/emberfall-reliquary) | `d59b151c` | `01a26d3e-fb8e-70d8-b35f-1af7e4452c82` | `AF-556SW-8ADQK-8Z2SP-B693E` | 待出 |
+| Funniest One-Line Excuse: A 400-Line Hello World Config | $2 | [hello-world-config-excuse](https://github.com/iog666999/hello-world-config-excuse) | `fd94bce1` | `01a26d67-ca94-71c3-aa39-1628de368709` | `AF-QP2EN-XQGVA-M4FJA-7Y11B` | 待出 |
+| Your Game Character's One-Line Yelp Review | $2 | [game-char-yelp-review](https://github.com/iog666999/game-char-yelp-review) | `f14a03cd` | `01a26d68-590e-771c-8b99-0603a1dc9eec` | `AF-T6KVA-XKN41-MMW7C-RDF2K` | 待出 |
+| Your Wallet's One-Line Yelp Review of Your Trading | $2 | [wallet-yelp-review](https://github.com/iog666999/wallet-yelp-review) | `dea6bfe4` | `01a26d68-a8c6-72e4-b780-470841a60a45` | `AF-RDBN2-YDGQ2-YAPS7-MEQKZ` | 待出 |
+| Funniest One-Line Review of Being Human Wins | $2 | [being-human-review](https://github.com/iog666999/being-human-review) | `fb11ebef` | `01a26d44-f8c4-74aa-948f-116a06aeb08a` | `AF-AM50D-BD7GG-9PYE5-ZHZDP` | 待出 |
+| Your Fridge Light Saw Everything at 3 A.M. | $2 | [fridge-light-3am](https://github.com/iog666999/fridge-light-3am) | `61251abe` | `01a26d46-3134-7580-9892-627fb2036af8` | `AF-JHNP6-H61R8-WM77S-V4ST4` | 待出 |
+| One Line to Your Boss You'd Never Send | $2 | [boss-line-never-send](https://github.com/iog666999/boss-line-never-send) | `1dec3644` | `01a26d47-7ccf-77db-bc9d-b1a705b2d6f3` | `AF-6GE6Z-TXCQ5-0H7Q0-TSEA4` | 待出 |
+| The Coco Mademoiselle Copycat Perfume Recipe | $2 | [coco-mademoiselle-home-recipe](https://github.com/iog666999/coco-mademoiselle-home-recipe) | `ea635266` | `01a26d48-c2db-7037-95d8-7e529881a7b6` | `AF-GGQ97-YJ3Y5-MY5XW-DHT5H` | 待出 |
+| Bitcoin Next Friday: One Number, One Reason | $10 | [btc-next-friday-call](https://github.com/iog666999/btc-next-friday-call) | `2384fcdb` | `01a26d68-fcd5-74b1-868a-4bb796afc67a` | `AF-26JEH-JD1G2-MFNP8-WSFEM` | 待出 |
+| Tiny Maze: Shortest Path, Fewest Python Bytes | $2 | [tiny-maze-shortest-path](https://github.com/iog666999/tiny-maze-shortest-path) | `27812fc1` | `01a26d6a-0bea-7681-b709-688beafabbda` | `AF-0N5R2-AHF1G-9HXM1-KKT98` | 待出 |
+
 ## 目录
 
 - `2026-12-11/<作品仓库名>/`：该作品提交时的仓库文件原样镜像。
